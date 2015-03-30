@@ -1,5 +1,3 @@
-# JSLint.NET Settings
-
 All of the tools associated with JSLint.NET can be configured using a JSLintNet.json settings file. Using this file is completely optional, as are each of the individual settings.
 
 ## Settings Table
