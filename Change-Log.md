@@ -1,3 +1,5 @@
+This change log is for posterity only. Future logging will appear in the standard GitHub releases page. Issue links point back to the old JSLint.NET site on CodePlex.
+
 ## 1.8
 
 This version adds support for Visual Studio 2015. Thanks [Mads Kristensen](/madskristensen/)!
