@@ -4,16 +4,90 @@ All of the tools associated with JSLint.NET can be configured using a JSLintNet.
 
 The table below explains the available options, their defaults and and which tools they're applicable to:
 
-| Option | Type | Default | Description | Visual Studio | Console | MSBuild |
-|--------|------|---------|-------------|---------------|---------|---------|
-| options | Object | empty | A dictionary of switches for JSLint. See the [JSLint website](http://www.jslint.com/lint.html#options) for the full list. | Yes | Yes | Yes |
-| ignore | String[] | empty | An array of files or folders to be ignored relative to the current path. | Yes | Yes | Yes |
-| errorLimit | Number | 1000 | The maximum total error limit before JSLint.NET will quit. | Yes | Yes | Yes |
-| fileLimit | Number | 1000 | The maximum total files scanned before JSLint.NET will quit. | Yes | Yes | Yes |
-| output | String | Error | Tells JSLint.NET how to output errors. Valid entries are "Error", "Warning" and "Message". | Yes | | Yes |
-| runOnSave | Boolean | false | True if a lintable file should be scanned for errors when it is saved. | Yes | | |
-| runOnBuild | Boolean | false | True if all lintable files should be scanned when the associated project is built. | Yes | | |
-| cancelBuild | Boolean | false | True if the build should be cancelled if any errors are found. Only applies when runOnBuild is true. | Yes | | |
+<table>
+    <tr>
+        <th><sub>Option</sub></th>
+        <th><sub>Type</sub></th>
+        <th><sub>Default</sub></th>
+        <th><sub>Description</sub></th>
+        <th><sub>Visual Studio</sub></th>
+        <th><sub>Console</sub></th>
+        <th><sub>MSBuild</sub></th>
+    </tr>
+    <tr>
+        <td><sub>options</sub></td>
+        <td><sub>Object</sub></td>
+        <td><sub>empty</sub></td>
+        <td><sub>A dictionary of switches for JSLint. See the <a href="http://old.jslint.com/lint.html#options">JSLint website</a> for the full list.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+    </tr>
+    <tr>
+        <td><sub>ignore</sub></td>
+        <td><sub>String[]</sub></td>
+        <td><sub>empty</sub></td>
+        <td><sub>An array of files or folders to be ignored relative to the current path.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+    </tr>
+    <tr>
+        <td><sub>errorLimit</sub></td>
+        <td><sub>Number</sub></td>
+        <td><sub>1000</sub></td>
+        <td><sub>The maximum total error limit before JSLint.NET will quit.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+    </tr>
+    <tr>
+        <td><sub>fileLimit</sub></td>
+        <td><sub>Number</sub></td>
+        <td><sub>1000</sub></td>
+        <td><sub>The maximum total files scanned before JSLint.NET will quit.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+    </tr>
+    <tr>
+        <td><sub>output</sub></td>
+        <td><sub>String</sub></td>
+        <td><sub>Error</sub></td>
+        <td><sub>Tells JSLint.NET how to output errors. Valid entries are "Error", "Warning" and "Message".</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub></sub></td>
+        <td><sub>Yes</sub></td>
+    </tr>
+    <tr>
+        <td><sub>runOnSave</sub></td>
+        <td><sub>Boolean</sub></td>
+        <td><sub>false</sub></td>
+        <td><sub>True if a lintable file should be scanned for errors when it is saved.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub></sub></td>
+        <td><sub></sub></td>
+    </tr>
+    <tr>
+        <td><sub>runOnBuild</sub></td>
+        <td><sub>Boolean</sub></td>
+        <td><sub>false</sub></td>
+        <td><sub>True if all lintable files should be scanned when the associated project is built.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub></sub></td>
+        <td><sub></sub></td>
+    </tr>
+    <tr>
+        <td><sub>cancelBuild</sub></td>
+        <td><sub>Boolean</sub></td>
+        <td><sub>false</sub></td>
+        <td><sub>True if the build should be cancelled if any errors are found. Only applies when runOnBuild is true.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub></sub></td>
+        <td><sub></sub></td>
+    </tr>
+</table>
+
 
 ## Example
 
