@@ -5,5 +5,4 @@ The second thing to note is that the new version will start at 2.0-beta.6. This 
 ## Breaking Changes
 
 * The schema in JSLintNet.json required some changes to match up with the new JSLint signature. If you use the JSLint.NET console or Visual Studio tooling, both tools will attempt to upgrade for you, but this is a **one way process**. The new settings file will not be compatible with older versions of JSLint.NET.
-* JSLint options have been pruned down to the bare minimum. Options like "ass", "nomen" and "stupid" have been removed altogether, so if there is any reliance on these upgrading will require code changes.
-* JSLint now recommends using Array methods for looping rather than traditional `for` loops. There is now an option to tolerate syntax loops.
+* Most JSLint options have been removed and a few new ones have been added. Options like "ass", "nomen" and "stupid" are gone altogether. I recommend checking the new [help page for JSLint](http://www.jslint.com/help.html) for more information.
