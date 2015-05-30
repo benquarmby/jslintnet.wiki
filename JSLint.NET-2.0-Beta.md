@@ -1,8 +1,8 @@
-A new beta of JSLint.NET is coming soon, and the first thing you should know is that it is full of breaking changes. It wraps Douglas Crockford's new ES6 version of [JSLint](http://www.jslint.com/) which is a complete rewrite of the original and is itself in beta at the time of writing. Read the [original announcement](https://plus.google.com/+DouglasCrockfordEsq/posts/aeJGSb7zheb) and [follow up](https://plus.google.com/+DouglasCrockfordEsq/posts/L5J71M2Kzu5) for more.
+JSLint.NET 2.0 is currently in [pre-release](https://github.com/benquarmby/jslintnet/releases), and the first thing you should know is that it is full of breaking changes. It wraps Douglas Crockford's new ES6 version of [JSLint](http://www.jslint.com/) which is a complete rewrite of the original and is itself in beta at the time of writing. Read the [original announcement](https://plus.google.com/+DouglasCrockfordEsq/posts/aeJGSb7zheb) and [follow up](https://plus.google.com/+DouglasCrockfordEsq/posts/L5J71M2Kzu5) for more.
 
-The second thing to note is that the new version will start at 2.0-beta.6. This is to distinguish it from the [previous beta](https://jslintnet.codeplex.com/wikipage?title=Announcing JSLint.NET 2.0 Beta) which unfortunately never became stable enough to release.
+The second thing to note is that the new version will start at 2.0-beta5. This is to distinguish it from the [previous beta](https://jslintnet.codeplex.com/wikipage?title=Announcing JSLint.NET 2.0 Beta) which unfortunately never became stable enough to release.
 
-You can follow the progress of JSLint.NET 2.0 Beta in the [ES6 branch](https://github.com/benquarmby/jslintnet/tree/es6).
+You can follow the progress of JSLint.NET 2.0 Beta in the [ES6 branch](https://github.com/benquarmby/jslintnet/tree/es6). This branch will be rebased against master on a semi-regular basis, so please do not depend on it.
 
 ## Breaking Changes
 
