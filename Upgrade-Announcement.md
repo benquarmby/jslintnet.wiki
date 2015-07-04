@@ -8,7 +8,7 @@ There are many great changes to look forward to including support for ES6 featur
 
 Be advised that both Visual Studio and NuGet will prompt for an automatic upgrade when 2.0.0 is released. **Do not upgrade unless both you and your code base are ready!**
 
-The best way to prepare is run some code through the [new JSLint online](http://www.jslint.com/) and learn about the [new options](http://www.jslint.com/help.html).
+The best way to prepare is run some code through the [new JSLint online](http://www.jslint.com/) and learn about the [new options](http://www.jslint.com/help.html). Douglas Crockford's [The Better Parts](https://www.youtube.com/watch?v=bo36MrBfTk4) talk from JSConfUY is also an excellent primer for what you can expect.
 
 It will be possible stay on the 1.x version of JSLint.NET for as long as necessary, but no bug fixes or new features will be added there.
 
