@@ -12,6 +12,6 @@ The best way to prepare is run some code through the [new JSLint online](http://
 
 ## Feedback
 
-If you have feedback specific to the new warnings JSLint produces **please do not post them here**! Please take them to the [Google+ community](https://plus.google.com/communities/104441363299760713736) where Douglas Crockford can respond to them directly.
+If you have feedback specific to the new warnings JSLint produces **please do not post them here**! Please take them to the [Google+ community](https://plus.google.com/communities/104441363299760713736) where Douglas Crockford can respond directly.
 
 As always, any bugs or issues specific to JSLint.NET (i.e. MSBuild or Visual Studio integration) should be posted here.
