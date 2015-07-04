@@ -10,6 +10,8 @@ Be advised that both Visual Studio and NuGet will prompt for an automatic upgrad
 
 The best way to prepare is run some code through the [new JSLint online](http://www.jslint.com/) and learn about the [new options](http://www.jslint.com/help.html).
 
+It will be possible stay on the 1.x version of JSLint.NET for as long as necessary, but no bug fixes or new features will be added there.
+
 ## Feedback
 
 If you have feedback specific to the new warnings JSLint produces **please do not post them here**! Please take them to the [Google+ community](https://plus.google.com/communities/104441363299760713736) where Douglas Crockford can respond directly.
