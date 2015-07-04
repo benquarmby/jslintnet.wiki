@@ -1,6 +1,6 @@
 # Warning! Upgrade Approaching!
 
-The current stable 1.x release of JSLint.NET will be the last version that wraps the [old JSLint](http://old.jslint.com/). From 2.0.0 forward ([beta currently available](https://github.com/benquarmby/jslintnet/releases/tag/v2.0.0-beta5)), JSLint.NET will wrap the new, rebuilt from the ground up version of JSLint.
+The current stable 1.x release of JSLint.NET will be the last version that wraps the [old JSLint](http://old.jslint.com/). From 2.0.0 forward ([beta currently available](https://github.com/benquarmby/jslintnet/releases/tag/v2.0.0-beta5)), JSLint.NET will wrap the new, rebuilt-from-the-ground-up version of JSLint.
 
 There are many great changes to look forward to including support for ES6 features like `let`. There are also several [breaking changes](https://github.com/benquarmby/jslintnet/wiki/JSLint.NET-2.0-Beta).
 
