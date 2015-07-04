@@ -6,7 +6,7 @@ There are many great changes to look forward to including support for ES6 featur
 
 ## How to Prepare
 
-Be advised that both Visual Studio and NuGet will prompt for an automatic upgrade when 2.0.0 is released. **Do not upgrade unless you and your code base are ready!**
+Be advised that both Visual Studio and NuGet will prompt for an automatic upgrade when 2.0.0 is released. **Do not upgrade unless both you and your code base are ready!**
 
 The best way to prepare is run some code through the [new JSLint online](http://www.jslint.com/) and learn about the [new options](http://www.jslint.com/help.html).
 
