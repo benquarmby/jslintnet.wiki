@@ -1,8 +1,6 @@
 # Warning! Upgrade Approaching!
 
-The current stable 1.x release of JSLint.NET will be the last version that wraps the [old JSLint](http://old.jslint.com/). From 2.0.0 forward ([beta currently available](https://github.com/benquarmby/jslintnet/wiki/JSLint.NET-2.0-Beta)), JSLint.NET will wrap the new, rebuilt from the ground up version of JSLint. There are many great changes to look forward to including support for ES6 features like `let`.
-
-But most notable for long time users are the option changes. Most switches have been removed and there are some new tolerances to be aware of. For example, functional iteration (i.e. `Array.prototype.forEach`) is preferred over syntactic `for` loops. The later must now be explicitly tolerated.
+The current stable 1.x release of JSLint.NET will be the last version that wraps the [old JSLint](http://old.jslint.com/). From 2.0.0 forward ([beta currently available](https://github.com/benquarmby/jslintnet/releases/tag/v2.0.0-beta5)), JSLint.NET will wrap the new, rebuilt from the ground up version of JSLint. There are many great changes to look forward to including support for ES6 features like `let`. There are also several [breaking changes](https://github.com/benquarmby/jslintnet/wiki/JSLint.NET-2.0-Beta).
 
 ## How to Prepare
 
@@ -10,6 +8,6 @@ Be advised that both Visual Studio and NuGet will prompt for an automatic upgrad
 
 ## Feedback
 
-If you have feedback specific to the new warnings JSLint produces **please do not post them here**! Please take them to the [Google+ community] (https://plus.google.com/communities/104441363299760713736).
+If you have feedback specific to the new warnings JSLint produces **please do not post them here**! Please take them to the [Google+ community](https://plus.google.com/communities/104441363299760713736) where Douglas Crockford can respond to them directly.
 
-As always bugs or issues specific to JSLint.NET (i.e. Visual Studio integration) should be posted here.
+As always, any bugs or issues specific to JSLint.NET (i.e. MSBuild or Visual Studio integration) should be posted here.
