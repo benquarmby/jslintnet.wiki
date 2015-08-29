@@ -1,6 +1,6 @@
 # Warning! Upgrade Approaching!
 
-**Update:** If you have seen this message before, please note that one last version on the 1.x line - v1.8.4 - has just been released to improve support for Visual Studio 2012 only environments.
+**Update:** If you have seen this message before, please note that one last version on the 1.x line - [v1.8.4](https://github.com/benquarmby/jslintnet/releases/tag/v1.8.4) - has just been released to improve support for Visual Studio 2012 only environments.
 
 The current stable 1.x release of JSLint.NET will be the last version that wraps the [old JSLint](http://old.jslint.com/). From 2.0.0 forward ([beta currently available](https://github.com/benquarmby/jslintnet/releases/tag/v2.0.0-beta5)), JSLint.NET will wrap the new, rebuilt-from-the-ground-up version of JSLint.
 
