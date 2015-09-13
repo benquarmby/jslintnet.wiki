@@ -106,7 +106,7 @@ The table below explains the available options, their defaults and and which too
         "browser": true,
         "unparam": true
     },
-    "predef": [
+    "globalVariables": [
         "require",
         "define"
     ],
