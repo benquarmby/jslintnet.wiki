@@ -1,3 +1,5 @@
+> Note: JSLint.NET 2.0 stable has been released. The following information will remain for posterity.
+
 JSLint.NET 2.0 is currently in [pre-release](https://github.com/benquarmby/jslintnet/releases), and the first thing you should know is that it is full of breaking changes. It wraps Douglas Crockford's new ES6 version of [JSLint](http://www.jslint.com/) which is a complete rewrite of the original and is itself in beta at the time of writing. Read the [original announcement](https://plus.google.com/+DouglasCrockfordEsq/posts/aeJGSb7zheb) and [follow up](https://plus.google.com/+DouglasCrockfordEsq/posts/L5J71M2Kzu5) for more.
 
 The second thing to note is that the new version will start at 2.0-beta5. This is to distinguish it from the [previous beta](https://jslintnet.codeplex.com/wikipage?title=Announcing JSLint.NET 2.0 Beta) which unfortunately never became stable enough to release.
