@@ -103,8 +103,7 @@ The table below explains the available options, their defaults and and which too
 ```JavaScript
 {
     "options": {
-        "browser": true,
-        "unparam": true
+        "browser": true
     },
     "globalVariables": [
         "require",
