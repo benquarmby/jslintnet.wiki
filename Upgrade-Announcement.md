@@ -1,18 +1,18 @@
-# Warning! Upgrade Approaching!
+# Version 2.0.0 is Here!
 
-**Update:** If you have seen this message before, please note that one last version on the 1.x line - [v1.8.4](https://github.com/benquarmby/jslintnet/releases/tag/v1.8.4) - has just been released to improve support for Visual Studio 2012 only environments.
+From 2.0.0 forward, JSLint.NET will wrap the new, rebuilt-from-the-ground-up version of JSLint.
 
-The current stable 1.x release of JSLint.NET will be the last version that wraps the [old JSLint](http://old.jslint.com/). From 2.0.0 forward ([beta currently available](https://github.com/benquarmby/jslintnet/releases/tag/v2.0.0-beta5)), JSLint.NET will wrap the new, rebuilt-from-the-ground-up version of JSLint.
+There are many great changes including support for ES6 features like `let`. There are also several [breaking changes](https://github.com/benquarmby/jslintnet/wiki/JSLint.NET-2.0-Beta).
 
-There are many great changes to look forward to including support for ES6 features like `let`. There are also several [breaking changes](https://github.com/benquarmby/jslintnet/wiki/JSLint.NET-2.0-Beta).
+## Dealing with New Warnings
 
-## How to Prepare
+If you are seeing this page, then Visual Studio or NuGet may have prompted for an automatic upgrade. You may also immediately notice a series of new warnings from JSLint.
 
-Be advised that both Visual Studio and NuGet will prompt for an automatic upgrade when 2.0.0 is released. **Do not upgrade unless both you and your code base are ready!**
+To understand the new warnings:
+* Read about the [new options on JSLint.com](http://www.jslint.com/help.html)
+* Watch Douglas Crockford's [The Better Parts](https://www.youtube.com/watch?v=bo36MrBfTk4) talk from JSConfUY
 
-The best way to prepare is run some code through the [new JSLint online](http://www.jslint.com/) and learn about the [new options](http://www.jslint.com/help.html). Douglas Crockford's [The Better Parts](https://www.youtube.com/watch?v=bo36MrBfTk4) talk from JSConfUY is also an excellent primer for what you can expect.
-
-It will be possible stay on the 1.x version of JSLint.NET for as long as necessary, but no bug fixes or new features will be added there.
+If you or your codebase are not ready for the new version of JSLint, you can downgrade back to the [last 1.x release](https://github.com/benquarmby/jslintnet/releases/tag/v1.8.4) of JSLint.NET. It will be possible stay on the 1.x version of JSLint.NET for as long as necessary, but no bug fixes or new features will be added there.
 
 ## Feedback
 
