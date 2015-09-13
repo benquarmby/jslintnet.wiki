@@ -25,7 +25,7 @@ The table below explains the available options, their defaults and and which too
     </tr>
     <tr>
         <td><sub>globalVariables</sub></td>
-        <td><sub>Array</sub></td>
+        <td><sub>String[]</sub></td>
         <td><sub>empty</sub></td>
         <td><sub>A list of known global variables to pass to JSLint.</sub></td>
         <td><sub>Yes</sub></td>
