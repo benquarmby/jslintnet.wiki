@@ -1,5 +1,7 @@
 # Version 2.0.0 is Here!
 
+> Note: JSLint.NET has jumped directly to 2.0.1. This is because Visual Studio extensions don't understand semantic versioning, in particular pre-release notation. To make sure users of the beta get prompted for an upgrade to the stable version, we have incremented the patch version.
+
 From 2.0.0 forward, JSLint.NET will wrap the new, rebuilt-from-the-ground-up version of JSLint.
 
 There are many great changes including support for ES6 features like `let`. There are also several [breaking changes](https://github.com/benquarmby/jslintnet/wiki/JSLint.NET-2.0-Beta).
