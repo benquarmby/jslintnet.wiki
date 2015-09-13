@@ -18,7 +18,16 @@ The table below explains the available options, their defaults and and which too
         <td><sub>options</sub></td>
         <td><sub>Object</sub></td>
         <td><sub>empty</sub></td>
-        <td><sub>A dictionary of switches for JSLint. See the <a href="http://old.jslint.com/lint.html#options">JSLint website</a> for the full list.</sub></td>
+        <td><sub>A dictionary of switches for JSLint. See the <a href="http://www.jslint.com/help.html">JSLint website</a> for the full list.</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+        <td><sub>Yes</sub></td>
+    </tr>
+    <tr>
+        <td><sub>globalVariables</sub></td>
+        <td><sub>Array</sub></td>
+        <td><sub>empty</sub></td>
+        <td><sub>A list of known global variables to pass to JSLint.</sub></td>
         <td><sub>Yes</sub></td>
         <td><sub>Yes</sub></td>
         <td><sub>Yes</sub></td>
@@ -94,13 +103,13 @@ The table below explains the available options, their defaults and and which too
 ```JavaScript
 {
     "options": {
-        "predef": {
-            "jQuery": false,
-            "$": false
-        },
         "browser": true,
         "unparam": true
     },
+    "predef": [
+        "require",
+        "define"
+    ],
     "ignore": [
         "\\libraries\\",
         "app-min.js"
