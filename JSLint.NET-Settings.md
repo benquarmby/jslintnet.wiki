@@ -124,7 +124,7 @@ The table below explains the available options, their defaults and and which too
 
 As of JSLint.NET 1.5.0, every setting in JSLintNet.json can be overridden for specific build configurations. This allows JSLint validation and error reporting to be easily customized for different builds.
 
-The most common use case is switching from Warning output in Debug mode to Error output in Release mode. However every setting can be changed, from adding ignore rules to changing JSLint options like the `debug` flag.
+The most common use case is switching from Warning output in Debug mode to Error output in Release mode. However every setting can be changed, from adding ignore rules to changing JSLint options like the `devel` flag.
 
 This is achieved by creating JSON files with the naming convention:
 
