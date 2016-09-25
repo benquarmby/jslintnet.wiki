@@ -84,7 +84,7 @@ The table below explains the available options, their defaults and and which too
         <td><sub>True if all lintable files should be scanned when the associated project is built.</sub></td>
         <td><sub>Yes</sub></td>
         <td><sub></sub></td>
-        <td><sub></sub></td>
+        <td><sub>N/A - Always on</sub></td>
     </tr>
     <tr>
         <td><sub>cancelBuild</sub></td>
@@ -93,7 +93,7 @@ The table below explains the available options, their defaults and and which too
         <td><sub>True if the build should be cancelled if any errors are found. Only applies when runOnBuild is true.</sub></td>
         <td><sub>Yes</sub></td>
         <td><sub></sub></td>
-        <td><sub></sub></td>
+        <td><sub>N/A - Depends on output</sub></td>
     </tr>
 </table>
 
